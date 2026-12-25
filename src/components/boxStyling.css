@@ -94,3 +94,21 @@
 .buttons-container>button:hover {
     box-shadow: 0px 0px 10px white;
 }
+
+.scoreBoard {
+    width: 100vw;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.scoreBoard div {
+    width: 125px;
+    height: 45px;
+
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}

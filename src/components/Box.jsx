@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import Cells from './Cells.jsx';
-import Welcome from './Welcome.jsx'
-import RestartReset from './RestartReset.jsx'
-import Status from './Status.jsx'
+import Welcome from './Welcome.jsx';
+import RestartReset from './RestartReset.jsx';
+import Status from './Status.jsx';
+import ScoreBoard from './ScoreBoard.jsx';
 
 const Box = () => {
     const [xIsNext, setXIsNext] = useState(true);
@@ -37,6 +38,7 @@ const Box = () => {
     return (
         <div className="outer">
             <Welcome />
+            <ScoreBoard />
             <Status whoWon={calculateWinner(squares)} isXNext={xIsNext} />
             <div className="board">
                 <div className="board-row">
